@@ -1,0 +1,154 @@
+Patch File for DeHackEd v3.0
+
+# Note: Use the pound sign ('#') to start comment lines.
+
+Doom version = 19
+Patch format = 6
+
+Misc 0
+Initial Health = 2147483647
+Initial Bullets = 0
+Max Health = 2147483647
+Max Soulsphere = 2147483647
+Soulsphere Health = 0
+Megasphere Health = 2147483647
+
+Thing 35 (Plasma Bullet)
+Initial frame = 26
+Death frame = 27
+Speed = 0
+
+Thing 46 (Health Potion)
+Initial frame = 21
+
+Frame 5
+Sprite subnumber = 2
+Duration = 22
+Next frame = 7
+
+Frame 6
+Sprite subnumber = 1
+Duration = 1
+Next frame = 5
+
+Frame 7
+Sprite subnumber = 1
+Duration = 17
+Next frame = 9
+
+Frame 8
+Sprite subnumber = 0
+Duration = 3
+Next frame = 18
+
+Frame 9
+Sprite subnumber = 0
+Duration = 1
+Next frame = 8
+
+Frame 18
+Sprite number = 2
+Next frame = 2
+
+Frame 19
+Sprite number = 20
+Duration = 0
+Next frame = 20
+
+Frame 20
+Sprite number = 20
+Duration = 40
+Next frame = 0
+
+Frame 21
+Sprite number = 61
+Sprite subnumber = 32768
+Duration = 4
+Next frame = 23
+
+Frame 23
+Sprite number = 61
+Sprite subnumber = 32769
+Duration = 4
+
+Frame 24
+Sprite number = 61
+Sprite subnumber = 32770
+Duration = 4
+
+Frame 25
+Sprite number = 61
+Sprite subnumber = 32771
+Next frame = 21
+
+Frame 26
+Sprite number = 20
+Sprite subnumber = 0
+Duration = 0
+Next frame = 19
+
+Frame 27
+Sprite number = 21
+Duration = 4
+
+Frame 28
+Sprite number = 21
+Sprite subnumber = 2
+Duration = 4
+Next frame = 35
+
+Frame 35
+Sprite number = 21
+Sprite subnumber = 3
+Duration = 4
+Next frame = 37
+
+Frame 37
+Sprite number = 21
+Sprite subnumber = 4
+Duration = 4
+Next frame = 0
+
+Weapon 0 (Fists)
+Shooting frame = 6
+
+Weapon 2 (Shotgun)
+Ammo type = 0
+Deselect frame = 0
+Select frame = 0
+Bobbing frame = 0
+Shooting frame = 0
+Firing frame = 0
+
+Weapon 3 (Chaingun)
+Deselect frame = 0
+Select frame = 0
+Bobbing frame = 0
+Shooting frame = 0
+Firing frame = 0
+
+Weapon 8 (Super Shotgun)
+Ammo type = 0
+Deselect frame = 0
+Select frame = 0
+Bobbing frame = 0
+Shooting frame = 0
+Firing frame = 0
+
+Pointer 4 (Frame 6)
+Codep Frame = 77
+
+Pointer 12 (Frame 18)
+Codep Frame = 87
+
+Pointer 13 (Frame 19)
+Codep Frame = 264
+
+Pointer 14 (Frame 20)
+Codep Frame = 809
+
+Text 25 34
+Picked up a health bonus.Gaining health may crash the game!
+
+Text 25 18
+Picked up an armor bonus.Got a golden coin!

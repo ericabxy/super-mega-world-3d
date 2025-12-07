@@ -1,0 +1,160 @@
+SW1BRCOM        64      64
+*   SW_S0DUM    0       0
+SW2BRCOM        64      64
+*   SW_S1DUM    0       0
+SW1BRN1         64      64
+*   SW_S0DUM    0       0
+SW2BRN1         64      64
+*   SW_S1DUM    0       0
+SW1BRN2         64      64
+*   SW_S0DUM    0       0
+SW2BRN2         64      64
+*   SW_S1DUM    0       0
+SW1BRNGN        64      64
+*   SW_S0DUM    0       0
+SW2BRNGN        64      64
+*   SW_S1DUM    0       0
+SW1BROWN        64      64
+*   SW_S0DUM    0       0
+SW2BROWN        64      64
+*   SW_S1DUM    0       0
+SW1COMM         64      64
+*   SW_S0DUM    0       0
+SW2COMM         64      64
+*   SW_S1DUM    0       0
+SW1COMP         64      64
+*   SW_S0DUM    0       0
+SW2COMP         64      64
+*   SW_S1DUM    0       0
+SW1DIRT         64      64
+*   SW_S0DUM    0       0
+SW2DIRT         64      64
+*   SW_S1DUM    0       0
+SW1EXIT         64      64
+*   SW_S0DUM    0       0
+SW2EXIT         64      64
+*   SW_S1DUM    0       0
+SW1GRAY         64      64
+*   SW_S0DUM    0       0
+SW2GRAY         64      64
+*   SW_S1DUM    0       0
+SW1GRAY1        64      64
+*   SW_S0DUM    0       0
+SW2GRAY1        64      64
+*   SW_S1DUM    0       0
+SW1METAL        64      64
+*   SW_S0DUM    0       0
+SW2METAL        64      64
+*   SW_S1DUM    0       0
+SW1PIPE         64      64
+*   SW_S0DUM    0       0
+SW2PIPE         64      64
+*   SW_S1DUM    0       0
+SW1SLAD         64      64
+*   SW_S0DUM    0       0
+SW2SLAD         64      64
+*   SW_S1DUM    0       0
+SW1STARG        64      64
+*   SW_S0DUM    0       0
+SW2STARG        64      64
+*   SW_S1DUM    0       0
+SW1STON1        64      64
+*   SW_S0DUM    0       0
+SW2STON1        64      64
+*   SW_S1DUM    0       0
+SW1STON2        64      64
+*   SW_S0DUM    0       0
+SW2STON2        64      64
+*   SW_S1DUM    0       0
+SW1STONE        64      64
+*   SW_S0DUM    0       0
+SW2STONE        64      64
+*   SW_S1DUM    0       0
+SW1STRTN        64      64
+*   SW_S0DUM    0       0
+SW2STRTN        64      64
+*   SW_S1DUM    0       0
+SW1BLUE         64      64
+*   SW_S0DUM    0       0
+SW2BLUE         64      64
+*   SW_S1DUM    0       0
+SW1CMT          64      64
+*   SW_S0DUM    0       0
+SW2CMT          64      64
+*   SW_S1DUM    0       0
+SW1GARG         64      64
+*   SW_S0DUM    0       0
+SW2GARG         64      64
+*   SW_S1DUM    0       0
+SW1GSTON        64      64
+*   SW_S0DUM    0       0
+SW2GSTON        64      64
+*   SW_S1DUM    0       0
+SW1HOT          64      64
+*   SW_S0DUM    0       0
+SW2HOT          64      64
+*   SW_S1DUM    0       0
+SW1LION         64      64
+*   SW_S0DUM    0       0
+SW2LION         64      64
+*   SW_S1DUM    0       0
+SW1SATYR        64      64
+*   SW_S0DUM    0       0
+SW2SATYR        64      64
+*   SW_S1DUM    0       0
+SW1SKIN         64      64
+*   SW_S0DUM    0       0
+SW2SKIN         64      64
+*   SW_S1DUM    0       0
+SW1VINE         64      64
+*   SW_S0DUM    0       0
+SW2VINE         64      64
+*   SW_S1DUM    0       0
+SW1WOOD         64      64
+*   SW_S0DUM    0       0
+SW2WOOD         64      64
+*   SW_S1DUM    0       0
+SW1PANEL        64      64
+*   SW_S0DUM    0       0
+SW2PANEL        64      64
+*   SW_S1DUM    0       0
+SW1ROCK         64      64
+*   SW_S0DUM    0       0
+SW2ROCK         64      64
+*   SW_S1DUM    0       0
+SW1MET2         64      64
+*   SW_S0DUM    0       0
+SW2MET2         64      64
+*   SW_S1DUM    0       0
+SW1WDMET        64      64
+*   SW_S0DUM    0       0
+SW2WDMET        64      64
+*   SW_S1DUM    0       0
+SW1BRIK         64      64
+*   SW_S0DUM    0       0
+SW2BRIK         64      64
+*   SW_S1DUM    0       0
+SW1MOD1         64      64
+*   SW_S0DUM    0       0
+SW2MOD1         64      64
+*   SW_S1DUM    0       0
+SW1ZIM          64      64
+*   SW_S0DUM    0       0
+SW2ZIM          64      64
+*   SW_S1DUM    0       0
+SW1STON6        64      64
+*   SW_S0DUM    0       0
+SW2STON6        64      64
+*   SW_S1DUM    0       0
+SW1TEK          64      64
+*   SW_S0DUM    0       0
+SW2TEK          64      64
+*   SW_S1DUM    0       0
+SW1MARB         64      64
+*   SW_S0DUM    0       0
+SW2MARB         64      64
+*   SW_S1DUM    0       0
+SW1SKULL        64      64
+*   SW_S0DUM    0       0
+SW2SKULL        64      64
+*   SW_S1DUM    0       0

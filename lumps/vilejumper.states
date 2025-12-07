@@ -1,0 +1,8 @@
+Spawn:
+	PLSS A 0
+	PLSS A 0 A_VileAttack
+	PLSS A 40 A_Scream
+	Stop
+Death:
+	PLSE BCDE 4
+	Stop

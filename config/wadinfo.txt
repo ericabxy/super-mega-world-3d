@@ -1,0 +1,44 @@
+[flats]
+flat1
+flat1d
+flat1e
+flat1f
+flat2d
+flat66
+flatf4
+
+[levels]
+map01
+
+[lumps]
+dehacked
+playpal
+
+[musics]
+d_runnin
+
+[sounds]
+dsfirxpl
+dsitemup
+dsoof
+dsplpain
+
+[sprites]
+bon2a0		16		32
+bon2b0		16		32
+bon2c0		16		32
+bon2d0		16		32
+plssa0		16		16
+plssb0		16		16
+plssc0		16		16
+plssd0		16		16
+plsse0		16		16
+plssf0		16		16
+plssg0		16		16
+punga0 		-48     -52
+pungb0  	-18     3
+pungc0  	-103    -33
+pungd0  	-116    -39
+
+[texture1]
+texture1

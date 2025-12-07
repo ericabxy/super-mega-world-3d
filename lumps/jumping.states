@@ -1,0 +1,17 @@
+Ready:
+	PUNG A 1 A_WeaponReady
+	Loop
+Deselect:
+	PUNG A 1 A_Lower
+	Loop
+Select:
+	PUNG A 1 A_Raise
+	Loop
+Fire:
+	PUNG B 1 A_FirePlasma
+	PUNG C 22
+	PUNG B 17
+	PUNG A 1 A_ReFire
+	PUNG A 3
+	PUNG A 1 A_ReFire
+	Goto Ready
